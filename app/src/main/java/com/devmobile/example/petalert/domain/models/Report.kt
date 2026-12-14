@@ -1,6 +1,7 @@
 package com.devmobile.example.petalert.domain.models
 
 // classe destinée à transporter les données
+// lutilisateur pourra ne pas mettre la localisation ni la photo
 data class Report(
     val id: String,
     val animalType: String,
