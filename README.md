@@ -1,6 +1,11 @@
 # PetAlert
 
 PetAlert est une application Android développée en Kotlin avec Jetpack Compose. Elle permet de consulter des signalements d'animaux perdus ou trouvés et d'en publier de nouveaux.
+## Démonstration
+
+- **Vidéo de démonstration sur téléphone :** <https://drive.google.com/file/d/1RNMEf7PaO6YzFqNSpcT-BQVjea3ZZUDa/view?usp=sharing>
+
+
 
 ## Fonctionnalités
 
@@ -101,11 +106,6 @@ SUPABASE_ANON_KEY=sb_publishable_FD2dilm-BRFH-dxulpt4og_2nTMZJEW
 
 
 Le projet Supabase doit également être configuré avec la table `reports` et le bucket Storage `report-photos`, conformément aux requêtes utilisées par l'application.
-
-
-## Démonstration
-
-- **Vidéo de démonstration sur téléphone :** <https://drive.google.com/file/d/1RNMEf7PaO6YzFqNSpcT-BQVjea3ZZUDa/view?usp=sharing>
 
 
 
