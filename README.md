@@ -104,8 +104,8 @@ Le projet Supabase doit également être configuré avec la table `reports` et l
 
 ## Démonstration
 
-- **Vidéo de démonstration sur téléphone :** à ajouter.
-- **Captures d'écran :** à ajouter (accueil, détail d'un signalement et formulaire de création).
+- **Vidéo de démonstration sur téléphone :** ```https://drive.google.com/file/d/1RNMEf7PaO6YzFqNSpcT-BQVjea3ZZUDa/view?usp=sharing```
+
 
 
 
