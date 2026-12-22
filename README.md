@@ -22,9 +22,9 @@ PetAlert est une application Android développée en Kotlin avec Jetpack Compose
 - **Retrofit** : appels HTTP vers l'API REST.
 - **Kotlin Serialization** : sérialisation des données échangées avec l'API.
 - **Supabase** : backend distant.
-    - **Supabase REST API (PostgREST)** : lecture et création des signalements dans la table `reports`.
-    - **Supabase Storage** : stockage des photos dans le bucket `report-photos`.
-    - Les données des signalements sont stockées côté Supabase dans une base PostgreSQL.
+  - **Supabase REST API (PostgREST)** : lecture et création des signalements dans la table `reports`.
+  - **Supabase Storage** : stockage des photos dans le bucket `report-photos`.
+  - Les données des signalements sont stockées côté Supabase dans une base PostgreSQL.
 - **CameraX** : aperçu et capture de photos avec la caméra arrière.
 - **Google Play Services Location** : récupération de la position actuelle, de la dernière position connue ou demande active de localisation.
 - **Android Geocoder** : conversion des coordonnées en adresse lorsque le service est disponible.
@@ -54,7 +54,7 @@ Les opérations implémentées comprennent :
 - la création d'un signalement ;
 - l'envoi d'une photo dans le bucket Supabase Storage.
 
-Les paramètres `SUPABASE_URL` et `SUPABASE_ANON_KEY` sont lus depuis le fichier local `local.properties`, 
+Les paramètres `SUPABASE_URL` et `SUPABASE_ANON_KEY` sont lus depuis le fichier local `local.properties`,
 puis exposés à l'application via `BuildConfig`. Ces valeurs sont des valeurs locales dans le local.properties.
 
 ## Tests et couverture
@@ -69,8 +69,9 @@ Pour lancer les tests :
 ```
 
 
-**Résultats détaillés :** 
-![tests.png](../../Pictures/Screenshots/tests.png)
+**Résultats détaillés :**
+
+![img.png](screenshots/img.png)
 
 ## Installation et lancement
 
@@ -104,7 +105,7 @@ Le projet Supabase doit également être configuré avec la table `reports` et l
 
 ## Démonstration
 
-- **Vidéo de démonstration sur téléphone :** ```https://drive.google.com/file/d/1RNMEf7PaO6YzFqNSpcT-BQVjea3ZZUDa/view?usp=sharing```
+- **Vidéo de démonstration sur téléphone :** <https://drive.google.com/file/d/1RNMEf7PaO6YzFqNSpcT-BQVjea3ZZUDa/view?usp=sharing>
 
 
 
